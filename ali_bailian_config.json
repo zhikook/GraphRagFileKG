@@ -1,0 +1,6 @@
+{
+  "access_id": "XXXXXX",
+  "access_key": "XXXXXXXXXXXXXXXXXXXXXXXXX",
+  "model": "qwen-turbo",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+}
